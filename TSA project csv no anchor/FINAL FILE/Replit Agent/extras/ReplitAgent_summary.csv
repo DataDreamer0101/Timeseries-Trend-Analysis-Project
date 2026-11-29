@@ -1,0 +1,6 @@
+Country,Code,Peak week,5-year peak week,Gap (weeks),Correlation,Zero weeks %,Result,File
+Pakistan,PK,2025-02-09,2025-02-09,0,1.0,95,PASS,ReplitAgent_PK_Final.csv
+United States,US,2026-03-08,2026-03-08,0,1.0,4,PASS,ReplitAgent_US_Final.csv
+United Kingdom,UK,2025-05-11,2025-05-11,0,1.0,72,PASS,ReplitAgent_UK_Final.csv
+India,IN,2025-02-09,2025-02-09,0,1.0,24,PASS,ReplitAgent_IN_Final.csv
+Worldwide,WW,2026-05-31,2026-05-31,0,1.0,0,PASS,ReplitAgent_WW_Final.csv

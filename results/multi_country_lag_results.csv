@@ -1,0 +1,8 @@
+Technology,Compared_To,Lag_Weeks,Correlation
+Gemini,IN,1,0.8
+Claude,US,1,0.88
+MetaQuest3,US,7,0.31
+MetaQuest3,WW,2,0.36
+AppleVisionPro,US,1,0.79
+AppleVisionPro,UK,1,0.75
+AppleVisionPro,WW,1,0.82

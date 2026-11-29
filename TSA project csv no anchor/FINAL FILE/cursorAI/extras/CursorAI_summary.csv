@@ -1,0 +1,6 @@
+Country,Code,Peak week,5-year peak week,Gap (weeks),Correlation,Zero weeks %,Result,File
+Pakistan,PK,2026-04-19,2026-04-19,0,1.0,40,PASS,CursorAI_PK_Final.csv
+United States,US,2026-06-14,2026-06-14,0,1.0,10,PASS,CursorAI_US_Final.csv
+United Kingdom,UK,2026-04-19,2026-04-19,0,1.0,38,PASS,CursorAI_UK_Final.csv
+India,IN,2025-04-06,2025-04-06,0,1.0,31,PASS,CursorAI_IN_Final.csv
+Worldwide,WW,2026-06-14,2026-06-14,0,1.0,0,PASS,CursorAI_WW_Final.csv

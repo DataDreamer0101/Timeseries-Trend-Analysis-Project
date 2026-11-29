@@ -1,0 +1,31 @@
+Product,Country,Avg_diff,Max_diff,Weeks_within_1pt,Max_week
+Cursor AI,PK,0.1,0.61,100%,2025-11-23
+Cursor AI,US,0.15,0.59,100%,2024-08-25
+Cursor AI,UK,0.1,1.0,100%,2026-11-15
+Cursor AI,IN,0.17,1.0,100%,2025-05-04
+Cursor AI,WW,0.18,0.74,100%,2025-04-20
+Perplexity AI,PK,0.22,0.93,100%,2026-11-15
+Perplexity AI,US,0.2,0.68,100%,2026-07-19
+Perplexity AI,UK,0.2,0.75,100%,2025-07-13
+Perplexity AI,IN,0.19,0.69,100%,2026-02-01
+Perplexity AI,WW,0.21,0.94,100%,2026-05-10
+Bolt.new,PK,0.02,0.66,100%,2026-11-08
+Bolt.new,US,0.15,0.61,100%,2025-03-02
+Bolt.new,UK,0.1,0.89,100%,2025-04-06
+Bolt.new,IN,0.25,0.78,100%,2026-03-29
+Bolt.new,WW,0.12,0.88,100%,2026-06-21
+Replit Agent,PK,0.0,0.05,100%,2026-03-29
+Replit Agent,US,0.15,0.63,100%,2025-01-19
+Replit Agent,UK,0.08,0.84,100%,2026-07-26
+Replit Agent,IN,0.09,1.5,99%,2026-11-15
+Replit Agent,WW,0.17,0.83,100%,2025-08-24
+Apple Vision Pro,PK,0.04,0.62,100%,2025-06-15
+Apple Vision Pro,US,0.25,2.69,99%,2023-06-04
+Apple Vision Pro,UK,0.21,1.17,99%,2023-06-04
+Apple Vision Pro,IN,0.18,1.02,99%,2023-06-04
+Apple Vision Pro,WW,0.1,0.74,100%,2023-07-09
+Meta Quest 3,PK,0.12,1.8,99%,2026-11-15
+Meta Quest 3,US,0.21,0.94,100%,2025-11-30
+Meta Quest 3,UK,0.21,0.92,100%,2023-12-24
+Meta Quest 3,IN,0.18,0.7,100%,2025-09-14
+Meta Quest 3,WW,0.21,1.01,99%,2023-10-22

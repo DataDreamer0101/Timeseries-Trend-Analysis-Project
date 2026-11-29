@@ -1,0 +1,6 @@
+Country,Code,Peak week,5-year peak week,Gap (weeks),Correlation,Zero weeks %,Result,File
+Pakistan,PK,2024-02-18,2024-02-18,0,1.0,3,PASS,PerplexityAI_PK_Final.csv
+United States,US,2025-09-21,2025-09-21,0,1.0,0,PASS,PerplexityAI_US_Final.csv
+United Kingdom,UK,2026-03-08,2026-03-08,0,1.0,0,PASS,PerplexityAI_UK_Final.csv
+India,IN,2025-08-10,2025-08-10,0,1.0,0,PASS,PerplexityAI_IN_Final.csv
+Worldwide,WW,2025-08-10,2025-08-10,0,1.0,0,PASS,PerplexityAI_WW_Final.csv

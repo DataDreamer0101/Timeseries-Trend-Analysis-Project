@@ -1,0 +1,19 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Compressed archives
+*.zip
+*.7z
+*.tar
+
+# IDE and OS files
+.DS_Store
+.vscode/
+.idea/

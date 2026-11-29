@@ -1,0 +1,56 @@
+Technology,Country,Trend_Type,Peak_Height,End_Value
+AppleVisionPro,IN,Spike & Crash (Fad),8.5,1.3
+AppleVisionPro,PK,Spike & Crash (Fad),6.6,0.4
+AppleVisionPro,UK,Spike & Crash (Fad),10.6,2.5
+AppleVisionPro,US,Spike & Crash (Fad),8.5,1.5
+AppleVisionPro,WW,Spike & Crash (Fad),6.8,1.9
+BoltNew,IN,Spike & Crash (Fad),73.9,18.3
+BoltNew,PK,Spike & Crash (Fad),6.9,0.2
+BoltNew,UK,Continuous Growth,48.8,48.8
+BoltNew,US,Continuous Growth,35.8,35.8
+BoltNew,WW,Continuous Growth,48.0,48.0
+ChatGPT,IN,Continuous Growth,64.1,64.1
+ChatGPT,PK,Continuous Growth,89.7,89.7
+ChatGPT,UK,Continuous Growth,97.4,97.4
+ChatGPT,US,Continuous Growth,94.4,94.4
+ChatGPT,WW,Continuous Growth,103.7,103.7
+Claude,IN,Continuous Growth,76.9,76.9
+Claude,PK,Continuous Growth,59.5,59.5
+Claude,UK,Continuous Growth,90.1,90.1
+Claude,US,Continuous Growth,91.2,91.2
+Claude,WW,Continuous Growth,82.9,82.9
+CursorAI,IN,Continuous Growth,64.0,64.0
+CursorAI,PK,Continuous Growth,17.8,17.8
+CursorAI,UK,Continuous Growth,61.7,61.7
+CursorAI,US,Continuous Growth,44.0,44.0
+CursorAI,WW,Continuous Growth,54.6,54.6
+Gemini,IN,Continuous Growth,22.7,22.7
+Gemini,PK,Continuous Growth,85.8,85.8
+Gemini,UK,Continuous Growth,98.1,98.1
+Gemini,US,Continuous Growth,107.5,107.5
+Gemini,WW,Continuous Growth,54.5,54.5
+HumaneAIPin,IN,Spike & Crash (Fad),10.8,-0.3
+HumaneAIPin,PK,Flat / No Interest,0.0,0.0
+HumaneAIPin,UK,Spike & Crash (Fad),5.5,0.3
+HumaneAIPin,US,Spike & Crash (Fad),11.2,3.0
+HumaneAIPin,WW,Volatile / Mixed,11.6,4.4
+MetaQuest3,IN,Continuous Growth,43.0,43.0
+MetaQuest3,PK,Continuous Growth,38.9,38.9
+MetaQuest3,UK,Sustained Plateau (Utility),16.7,14.4
+MetaQuest3,US,Continuous Growth,21.6,21.4
+MetaQuest3,WW,Continuous Growth,30.1,29.1
+PerplexityAI,IN,Continuous Growth,47.0,47.0
+PerplexityAI,PK,Continuous Growth,49.9,49.9
+PerplexityAI,UK,Continuous Growth,57.6,57.6
+PerplexityAI,US,Continuous Growth,30.1,30.1
+PerplexityAI,WW,Continuous Growth,55.6,55.6
+RabbitR1,IN,Spike & Crash (Fad),17.5,1.9
+RabbitR1,PK,Flat / No Interest,1.8,0.2
+RabbitR1,UK,Spike & Crash (Fad),27.9,0.7
+RabbitR1,US,Spike & Crash (Fad),22.9,4.7
+RabbitR1,WW,Spike & Crash (Fad),21.6,3.7
+ReplitAgent,IN,Continuous Growth,26.2,26.2
+ReplitAgent,PK,Spike & Crash (Fad),6.5,-1.1
+ReplitAgent,UK,Continuous Growth,36.8,36.8
+ReplitAgent,US,Continuous Growth,63.4,63.4
+ReplitAgent,WW,Continuous Growth,73.2,73.2
